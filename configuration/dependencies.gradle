@@ -17,6 +17,6 @@ ext.testLibDependencies = [
         junitJupiterJunitJupiterApiVersion   : '6.2.0-M1', //group: 'org.junit.jupiter', name: 'junit-jupiter-api'
         junitJupiterJunitJupiterEngineVersion: '6.2.0-M1', //group: 'org.junit.jupiter', name: 'junit-jupiter-engine'
         junitJupiterJunitJupiterParamsVersion: '6.2.0-M1', //group: 'org.junit.jupiter', name: 'junit-jupiter-params'
-        mockitoMockitoCoreVersion            : '5.24.0', //group: 'org.mockito', name: 'mockito-core'
-        mockitoMockitoJunitJupiterVersion    : '5.24.0', //group: 'org.mockito', name: 'mockito-junit-jupiter'
+        mockitoMockitoCoreVersion            : '5.25.0', //group: 'org.mockito', name: 'mockito-core'
+        mockitoMockitoJunitJupiterVersion    : '5.25.0', //group: 'org.mockito', name: 'mockito-junit-jupiter'
 ]
