@@ -17,7 +17,6 @@ configurations.configureEach {
 
 dependencies {
     implementation 'org.slf4j:slf4j-api:' + rootProject.dependencyVersions.slf4jSlf4jApiVersion
-    spotbugsPlugins 'com.github.spotbugs:spotbugs:' + rootProject.buildDependencies.githubSpotbugsSpotbugsVersion
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
